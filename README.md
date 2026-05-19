@@ -16,7 +16,7 @@ This repository shows one method of getting [PPP_support.h](https://stroustrup.c
 
 * Initially, I received the following error when attempting to compile PPP_support.h:
 
-```
+    ```
     error: ‘size_t’ has not been declared [-Wtemplate-body]
     26 |                 T& operator[](size_t i)
         |                               ^~~~~~
@@ -24,9 +24,9 @@ This repository shows one method of getting [PPP_support.h](https://stroustrup.c
     note: ‘size_t’ is defined in header ‘<cstddef>’; this is probably 
     fixable by adding ‘#include <cstddef>’
     +++ |+#include <cstddef>
-```
+    ```
 
-To resolve this error, [as suggested by Bryan Unruh](https://stackoverflow.com/questions/79136629/ppp3-first-program-giving-error-message-incomplete-type-pppchecked-string-i) and ['BRZ owner'](https://stackoverflow.com/a/78955413/13097194), I added 'std::' before each size_t reference.
+    To resolve this error, [as suggested by Bryan Unruh](https://stackoverflow.com/questions/79136629/ppp3-first-program-giving-error-message-incomplete-type-pppchecked-string-i) and ['BRZ owner'](https://stackoverflow.com/a/78955413/13097194), I added 'std::' before each size_t reference.
 
 * You'll also need to add a 'build' folder within your copy of this repository before launching `run_cmake.sh`, as that folder is referenced within that shell script.
 
